@@ -1,0 +1,1 @@
+**Transmission easy client** is a browser extension/plug-in that lets you monitor and control your transmission torrent client from your browser. It also lets you add torrents using the context menu on any webpage.
